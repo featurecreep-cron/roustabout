@@ -25,7 +25,7 @@ dependencies = [
     "click==8.5.1",
     "ruamel.yaml==0.19.1",
     "secretscreen==0.6.1",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "structlog==26.1.0",
 ]
 

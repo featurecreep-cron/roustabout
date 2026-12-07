@@ -21,7 +21,7 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -34,7 +34,7 @@ click==8.5.1
     # via
     #   roustabout (pyproject.toml)
     #   uvicorn
-coverage==7.17.5
+coverage==7.18.0
     # via pytest-cov
 cryptography==50.0.2
     # via pyjwt
@@ -49,11 +49,11 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.2
+httpcore2==2.17.0
     # via httpx2
-httpx==0.28.1
+httpx==0.29.0
     # via roustabout (pyproject.toml)
-httpx2==2.16.2
+httpx2==2.17.0
     # via mcp
 idna==3.20
     # via
@@ -79,7 +79,7 @@ mypy-extensions==1.2.0
     # via mypy
 opentelemetry-api==1.45.2
     # via mcp
-packaging==26.3
+packaging==26.4
     # via pytest
 pathspec==1.1.1
     # via mypy
@@ -128,7 +128,7 @@ ruamel-yaml==0.19.1
     # via roustabout (pyproject.toml)
 ruff==0.17.6
     # via roustabout (pyproject.toml)
-secretscreen==0.6.0
+secretscreen==0.6.1
     # via roustabout (pyproject.toml)
 sse-starlette==3.7.1
     # via mcp
@@ -162,7 +162,7 @@ urllib3==2.8.0
     # via
     #   docker
     #   requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via
     #   mcp
     #   roustabout (pyproject.toml)

@@ -130,7 +130,7 @@ ruff==0.17.7
     # via roustabout (pyproject.toml)
 secretscreen==0.6.1
     # via roustabout (pyproject.toml)
-sse-starlette==3.7.1
+sse-starlette==3.7.3
     # via mcp
 starlette==1.10.0
     # via

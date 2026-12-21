@@ -40,7 +40,7 @@ cryptography==50.0.2
     # via pyjwt
 docker==7.2.0
     # via roustabout (pyproject.toml)
-fastapi==0.167.0
+fastapi==0.168.0
     # via roustabout (pyproject.toml)
 h11==0.16.0
     # via
@@ -130,7 +130,7 @@ ruff==0.17.8
     # via roustabout (pyproject.toml)
 secretscreen==0.6.1
     # via roustabout (pyproject.toml)
-sse-starlette==3.7.3
+sse-starlette==3.8.0
     # via mcp
 starlette==1.10.0
     # via
@@ -162,7 +162,7 @@ urllib3==2.8.1
     # via
     #   docker
     #   requests
-uvicorn==0.56.0
+uvicorn==0.57.0
     # via
     #   mcp
     #   roustabout (pyproject.toml)

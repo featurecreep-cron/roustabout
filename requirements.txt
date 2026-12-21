@@ -40,7 +40,7 @@ cryptography==50.0.2
     # via pyjwt
 docker==7.2.0
     # via roustabout (pyproject.toml)
-fastapi==0.165.2
+fastapi==0.167.0
     # via roustabout (pyproject.toml)
 h11==0.16.0
     # via
@@ -55,7 +55,7 @@ httpx==0.29.0
     # via roustabout (pyproject.toml)
 httpx2==2.18.1
     # via mcp
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -130,7 +130,7 @@ ruff==0.17.7
     # via roustabout (pyproject.toml)
 secretscreen==0.6.1
     # via roustabout (pyproject.toml)
-sse-starlette==3.7.1
+sse-starlette==3.7.3
     # via mcp
 starlette==1.10.0
     # via
@@ -158,7 +158,7 @@ typing-inspection==0.4.5
     #   fastapi
     #   mcp
     #   pydantic
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   docker
     #   requests

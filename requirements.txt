@@ -73,7 +73,7 @@ mcp==2.3.0
     # via roustabout (pyproject.toml)
 mcp-types==2.3.0
     # via mcp
-mypy==2.4.1
+mypy==2.5.0
     # via roustabout (pyproject.toml)
 mypy-extensions==1.2.0
     # via mypy
@@ -162,7 +162,7 @@ urllib3==2.8.1
     # via
     #   docker
     #   requests
-uvicorn==0.57.0
+uvicorn==0.58.0
     # via
     #   mcp
     #   roustabout (pyproject.toml)

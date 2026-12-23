@@ -41,7 +41,7 @@ mcp = [
 server = [
     "docker==7.2.0",
     "fastapi==0.168.3",
-    "uvicorn==0.57.0",
+    "uvicorn==0.58.0",
 ]
 dev = [
     "pytest==9.2.0",
@@ -49,7 +49,7 @@ dev = [
     "pytest-mock==3.17.0",
     "pytest-cov==7.1.0",
     "ruff==0.17.8",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
 ]
 
 [project.scripts]

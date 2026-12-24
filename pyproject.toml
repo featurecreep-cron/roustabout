@@ -24,7 +24,7 @@ classifiers = [
 dependencies = [
     "click==8.5.1",
     "ruamel.yaml==0.19.1",
-    "secretscreen==0.6.1",
+    "secretscreen==0.6.2",
     "httpx==0.29.0",
     "structlog==26.1.0",
 ]
@@ -40,7 +40,7 @@ mcp = [
 ]
 server = [
     "docker==7.2.0",
-    "fastapi==0.168.3",
+    "fastapi==0.168.4",
     "uvicorn==0.58.0",
 ]
 dev = [

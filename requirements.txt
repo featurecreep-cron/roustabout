@@ -132,7 +132,7 @@ secretscreen==0.6.2
     # via roustabout (pyproject.toml)
 sse-starlette==3.8.0
     # via mcp
-starlette==1.10.0
+starlette==1.11.0
     # via
     #   fastapi
     #   mcp

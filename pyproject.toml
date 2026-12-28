@@ -40,7 +40,7 @@ mcp = [
 ]
 server = [
     "docker==7.2.0",
-    "fastapi==0.168.4",
+    "fastapi==0.168.5",
     "uvicorn==0.58.0",
 ]
 dev = [

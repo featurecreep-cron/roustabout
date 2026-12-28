@@ -40,7 +40,7 @@ cryptography==50.0.2
     # via pyjwt
 docker==7.2.0
     # via roustabout (pyproject.toml)
-fastapi==0.167.0
+fastapi==0.168.4
     # via roustabout (pyproject.toml)
 h11==0.16.0
     # via
@@ -73,11 +73,11 @@ mcp==2.3.0
     # via roustabout (pyproject.toml)
 mcp-types==2.3.0
     # via mcp
-mypy==2.4.1
+mypy==2.5.0
     # via roustabout (pyproject.toml)
 mypy-extensions==1.2.0
     # via mypy
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via mcp
 packaging==26.4
     # via pytest
@@ -96,7 +96,7 @@ pydantic==2.14.4
     #   mcp-types
 pydantic-core==2.50.5
     # via pydantic
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pyjwt==2.15.1
     # via mcp
@@ -112,7 +112,7 @@ pytest-cov==7.1.0
     # via roustabout (pyproject.toml)
 pytest-mock==3.17.0
     # via roustabout (pyproject.toml)
-python-multipart==0.0.34
+python-multipart==0.0.37
     # via mcp
 referencing==0.37.0
     # via
@@ -126,13 +126,13 @@ rpds-py==2026.9.1
     #   referencing
 ruamel-yaml==0.19.1
     # via roustabout (pyproject.toml)
-ruff==0.17.7
+ruff==0.17.8
     # via roustabout (pyproject.toml)
-secretscreen==0.6.1
+secretscreen==0.6.2
     # via roustabout (pyproject.toml)
-sse-starlette==3.7.3
+sse-starlette==3.8.0
     # via mcp
-starlette==1.10.0
+starlette==1.11.0
     # via
     #   fastapi
     #   mcp
@@ -162,7 +162,7 @@ urllib3==2.8.1
     # via
     #   docker
     #   requests
-uvicorn==0.56.0
+uvicorn==0.58.0
     # via
     #   mcp
     #   roustabout (pyproject.toml)

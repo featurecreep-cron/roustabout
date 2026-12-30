@@ -34,7 +34,7 @@ click==8.5.1
     # via
     #   roustabout (pyproject.toml)
     #   uvicorn
-coverage==7.18.0
+coverage==7.18.1
     # via pytest-cov
 cryptography==50.0.2
     # via pyjwt

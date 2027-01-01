@@ -49,11 +49,11 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpcore2==2.18.3
+httpcore2==2.18.4
     # via httpx2
 httpx==0.29.0
     # via roustabout (pyproject.toml)
-httpx2==2.18.3
+httpx2==2.18.4
     # via mcp
 idna==3.22
     # via
